@@ -86,11 +86,13 @@
 - Left sidebar on desktop, bottom tab bar on mobile
 - Sidebar shows: Zivika logo + "Zivika Scribe" text, then navigation items
 - Navigation items:
-  1. **Queue** (home icon) — Home screen, default view
-  2. **Patients** (users icon) — Patient registry and search
-  3. **Collections** (indian-rupee icon) — Daily collection tracker
-  4. **Analytics** (bar-chart icon) — Dashboard with stats
-  5. **Settings** (settings icon) — Clinic setup, templates, preferences
+  1. **Queue** (LayoutList icon) — /queue — Home screen, default view
+  2. **Patients** (Users icon) — /patients — Patient registry and search
+  3. **Scribe** (Mic icon) — /scribe — **CORE FEATURE**. Center position in both sidebar and bottom nav. Instagram-style raised center button in mobile bottom nav.
+  4. **Analytics** (BarChart3 icon) — /analytics — Dashboard with stats
+  5. **Settings** (Settings icon) — /settings — Clinic setup, templates, preferences, **Payments & Collections tab**
+- Collections is NOT a separate nav item — it lives inside Settings → Payments tab
+- Routes /consultation/* and /review/* render full-screen with NO sidebar/header/bottomnav
 
 ### Screen Flow (Doctor's Daily Journey)
 1. Doctor opens app → sees **Queue Screen** (today's patient list)
@@ -302,20 +304,21 @@
 ---
 
 ## CURRENT BUILD STATUS
-- [ ] Project initialized
-- [ ] CONTEXT.md created
-- [ ] Branding and design system set up
-- [ ] Layout (sidebar + bottom nav) built
-- [ ] Queue screen
-- [ ] Patient registration and history
-- [ ] Consultation screen
-- [ ] Preview-edit screen
-- [ ] Branded prescription PDF
-- [ ] WhatsApp delivery (simulated)
+- [x] Project initialized
+- [x] CONTEXT.md created
+- [x] Branding and design system set up
+- [x] Layout (sidebar + bottom nav) built
+- [x] Queue screen
+- [x] Patient registration and history
+- [x] Consultation screen
+- [x] Preview-edit screen
+- [x] Branded prescription PDF
+- [x] WhatsApp delivery (simulated)
 - [ ] Follow-up reminders (database scheduled)
 - [ ] Collection tracker
-- [ ] Analytics dashboard
-- [ ] Settings / clinic setup
+- [x] Analytics dashboard
+- [x] Settings / clinic setup
+- [x] Final UI polish pass completed (QueueItem pill buttons, Sidebar ChevronRight, consultation 3-ring pulse + gradient button + breathe + transcript borders, review paper shadow + shimmer Approve button, SuccessOverlay SVG draw-on checkmark, BottomNav ring-white + pulse-scribe, globals.css all animations)
 - [ ] Sarvam AI integration
 - [ ] Groq AI integration
 - [ ] Edit logging system
